@@ -1,7 +1,7 @@
 Reports can be used for blog posts, project reports, and general updates.
 
 # Overview
-> `LAVISEHA.github.io` is based off the Jekyll Serif Theme. In these theme, blogs are called `services`. Therefore, in this website, whenever you see something called a `service` know that it is related to a blog. 
+> `LAVISEHA.github.io` is based off the Jekyll Serif Theme. In these theme, reports are called `services`. Therefore, in this website, whenever you see something called a `service` know that it is related to a report. 
 
 ### Where are reports displayed?
 Reports are listed in the main landing page of the website. It is also possible to find them by clicking "Reports" in the top menu.
