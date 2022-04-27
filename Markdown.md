@@ -1,0 +1,32 @@
+This page shows you markdown basics. 
+
+To see the text either:
+1. Click `Raw` or
+2. Click the pencil to edit, and toggle between the `Write` and `Preview` tags.
+
+# Header 1
+## Header 2
+### Header 3
+Normal Text
+**Bold Text**
+_Italic Text_
+
+> Comment text
+
+Ordered list:
+1. first
+2. second
+    1. indent with 4 spaces
+    2. indent with 4 spaces here too
+
+Unordered list:
+- thing
+- thing
+- other thing
+
+[This is a link to your live website](https://laviseha.github.io/)
+
+This is an image:
+<img width="358" alt="image" src="https://user-images.githubusercontent.com/7307817/165524990-b89a1ff5-3cd2-4508-9964-a529e9adefed.png">
+Note: you can paste images into the Editor and they will show up like this!
+
