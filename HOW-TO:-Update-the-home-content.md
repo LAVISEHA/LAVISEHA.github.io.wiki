@@ -24,10 +24,11 @@ show_call_box: true
 Serif contains content types for a typical business website. The theme is fully responsive, blazing fast and artfully illustrated.
 ```
 
-    1. Update the `title`. This is not shown but is used in Google searches.
-    2. Update the `description`. This is not shown but is used in Google searches.
-    3. Update the `intro_image`. This is the image shown.
-    4. Update the content (replacing `# Serif - A Jekyll Business Theme.`).
+It is recommended that you:
+- Update the `title`. This is not shown but is used in Google searches.
+- Update the `description`. This is not shown but is used in Google searches.
+- Update the `intro_image`. This is the image shown.
+- Update the content (replacing `# Serif - A Jekyll Business Theme...`).
 
 
 5. To save your changes and push them to the website:
