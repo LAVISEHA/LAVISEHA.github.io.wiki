@@ -31,6 +31,18 @@ This is an image:
 
 Note: you can paste images into the Editor and they will show up like this!
 
+This is a table: 
+
+| Day       | Opening Hours   |
+| --------- | --------------- |
+| Tuesday   | 8:30am - 5:00pm |
+| Wednesday | 8:30am - 5:00pm |
+| Thursday  | 8:30am - 5:00pm |
+| Friday    | 8:30am - 5:00pm |
+| Saturday  | 10:am - 4:00pm  |
+| Saturday  | Closed          |
+
+
 This is a line
 ------------------------
 
