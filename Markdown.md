@@ -27,6 +27,14 @@ Unordered list:
 
 This is an image:
 
+This is how you add an image: 
+
+`![DESCRIBE IMAGE](/images/MY_IMAGE_NAME.jpg)`
+
+This is a second way to add an image: 
+
+`<img width="358" alt="image" src="/images/MY_IMAGE_NAME.jpg">`
+
 <img width="358" alt="image" src="https://user-images.githubusercontent.com/7307817/165524990-b89a1ff5-3cd2-4508-9964-a529e9adefed.png">
 
 Note: you can paste images into the Editor and they will show up like this!
