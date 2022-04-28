@@ -72,7 +72,7 @@ Each of the `.md` files in this folder represents a different team member.
 title: "PERSON NAME"
 date: 2018-11-19T10:47:58+10:00
 draft: false
-image: "images/PICTURE_OF_TEAMMATE.jpg"
+image: "images/team/person_icon.png"
 jobtitle: "JOB DESCRIPTION"
 linkedinurl: ""
 promoted: true
