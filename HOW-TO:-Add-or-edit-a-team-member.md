@@ -75,6 +75,7 @@ draft: false
 image: "images/PICTURE_OF_TEAMMATE.jpg"
 jobtitle: "JOB DESCRIPTION"
 linkedinurl: ""
+promoted: true
 weight: 1
 layout: team
 ---
