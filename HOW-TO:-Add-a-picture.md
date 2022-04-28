@@ -15,3 +15,16 @@ To add a picture:
     3. Click `Commit` to save your changes.
 
 <img width="739" alt="image" src="https://user-images.githubusercontent.com/7307817/165531646-e88c7ba3-dbff-43df-b479-38f3570168ee.png">
+
+## Add a photo to a `.md` file
+You can add a photo to any `.md` file, for example, you can add it to a report called `accounting.md`.
+
+Your photo is now located at: `images/MY_IMAGE_NAME.jpg`
+
+This is how you add an image: 
+
+`![DESCRIBE IMAGE](/images/MY_IMAGE_NAME.jpg)`
+
+This is a second way to add an image: 
+
+`<img width="358" alt="image" src="/images/MY_IMAGE_NAME.jpg">`
