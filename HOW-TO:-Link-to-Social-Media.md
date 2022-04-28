@@ -16,6 +16,8 @@ To change these links:
 `
 5. Each icon has a name, an image, and a link. Update the link to link to your website, for example, your twitter.
 
+<img width="477" alt="image" src="https://user-images.githubusercontent.com/7307817/165748682-36f4fef4-a2c8-4f4e-89ab-3063cc264287.png">
+
 5. To save your changes and push them to the website:
     1. Scroll to the bottom of the file.
     2. Add a descriptive commit message to let others know what you are changing. For example: "I updated the image to the group portrait"
