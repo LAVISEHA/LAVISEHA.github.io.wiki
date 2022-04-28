@@ -1,11 +1,15 @@
-Original Theme logo: 
+# Examples of logos
+
+## Original Theme logo: 
+
 <img width="1031" alt="image" src="https://user-images.githubusercontent.com/7307817/165739717-c20059dc-cfe8-47d3-8bc6-29dcfae667d4.png">
---------------------------------
-Example of an updated logo: 
+
+## Example of an updated logo: 
+
 <img width="1005" alt="image" src="https://user-images.githubusercontent.com/7307817/165739776-21d9339a-a065-443a-ac39-a90607c690c9.png">
 
 --------------------------------
-To update the logo:
+# To update the logo:
 
 1. Go to the [Github repository](https://github.com/LAVISEHA/LAVISEHA.github.io).
 
