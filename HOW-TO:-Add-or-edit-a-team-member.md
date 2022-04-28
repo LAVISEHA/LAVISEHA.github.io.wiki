@@ -1,9 +1,34 @@
 Team members can be seen by clicking on the `Team` Menu option.
 
-# Editing or Adding a Blog:
+# The "Team" list page:
+As shown in this screenshot of the original theme:
+<img width="966" alt="image" src="https://user-images.githubusercontent.com/7307817/165743076-023b8031-ca33-480d-a72c-86ee6c4ec4e8.png">
+
+When you click on the "Team" menu item, you are directed to a list of teammates. There is some content above this list of reports. 
+
+To edit this content:
+
+1. Go to the [Github repository](https://github.com/LAVISEHA/LAVISEHA.github.io).
+
+2. Open the `team.md` file. Here is the [link to .services.md](https://github.com/LAVISEHA/LAVISEHA.github.io/blob/bh-pages/team.md)
+
+3. Click on the pencil to start editing. <img width="358" alt="image" src="https://user-images.githubusercontent.com/7307817/165524990-b89a1ff5-3cd2-4508-9964-a529e9adefed.png">. 
+
+4. To change the content, change the main body of the file.
+<img width="906" alt="image" src="https://user-images.githubusercontent.com/7307817/165743372-e721bb3b-8428-4336-a397-fc726cc4befa.png">
+
+5. To save your changes and push them to the website:
+    1. Scroll to the bottom of the file.
+    2. Add a descriptive commit message to let others know what you are changing. For example: "I updated the image to the group portrait"
+    3. Click `Commit` to save your changes.
+
+<img width="739" alt="image" src="https://user-images.githubusercontent.com/7307817/165531646-e88c7ba3-dbff-43df-b479-38f3570168ee.png">
+
+
+
+# Editing or Adding a Team mate:
 ## Where is the content for team members located in Github? 
 
-All blogs are located in the following folder (also called a directory):
 1. Go to the [Github repository](https://github.com/LAVISEHA/LAVISEHA.github.io).
 
 2. Open the `_team` directory by clicking on it, or follow this [direct link to `_team`](https://github.com/LAVISEHA/LAVISEHA.github.io/tree/bh-pages/_team). 
@@ -16,11 +41,7 @@ Each of the `.md` files in this folder represents a different team member.
 
 2. Click on the pencil to start editing. <img width="358" alt="image" src="https://user-images.githubusercontent.com/7307817/165524990-b89a1ff5-3cd2-4508-9964-a529e9adefed.png">. 
 
-3. To change the title shown on the `Reports` list, change the `title`
-
-<img width="375" alt="image" src="https://user-images.githubusercontent.com/7307817/165533862-b183f5a7-8651-489e-a95c-67971f598062.png">
-
-4. To change the other content, change the main body of the file.
+3. Make any needed changes. See Adding a new Teammate.
 
 5. To save your changes and push them to the website:
     1. Scroll to the bottom of the file.
@@ -29,8 +50,8 @@ Each of the `.md` files in this folder represents a different team member.
 
 <img width="739" alt="image" src="https://user-images.githubusercontent.com/7307817/165531646-e88c7ba3-dbff-43df-b479-38f3570168ee.png">
 
-## To add a new blog:
-1. In the `_services` directory, Click `Add file` and then click `Create new file`.
+## To add a new teammate:
+1. In the `_team` directory, Click `Add file` and then click `Create new file`.
  
 <img width="331" alt="image" src="https://user-images.githubusercontent.com/7307817/165534580-28a2f4fb-9e4f-45ba-9ffc-e3886083cf5d.png">
 
